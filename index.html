@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17130f">
+  <title>ASR KAFE | Mazali ta'mlar</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a class="brand" href="#bosh-sahifa">
+    <span class="brand-mark">A</span>
+    <span>ASR <b>KAFE</b>
+      <small>MAZALI TA'MLAR MASKANI</small>
+    </span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle">☰</button>
+
+  <nav class="navbar" id="navbar">
+    <a href="#salatlar">Salatlar</a>
+    <a href="#shashliklar">Shashliklar</a>
+    <a href="#taomlar">Taomlar</a>
+  </nav>
+
+  <a class="header-cta" href="#menyu">
+    Menyuni ko'rish <span>↗</span>
+  </a>
+</header>
+
+<main>
+
+<section class="hero" id="bosh-sahifa">
+  <div class="hero-content">
+    <span class="eyebrow">
+      <i></i> ASR KAFEGA XUSH KELIBSIZ
+    </span>
+
+    <h1>Har bir ta'mda<br><em>alohida zavq.</em></h1>
+
+    <p>
+      Yoqimli muhit, mehr bilan tayyorlangan taomlar
+      va unutilmas ta'mlar — barchasi bir manzilda.
+    </p>
+
+    <a class="primary-btn" href="#menyu">
+      Menyuni ko'rish <span>↓</span>
+    </a>
+  </div>
+
+  <div class="hero-art">
+    <div class="hero-orbit orbit-one"></div>
+    <div class="hero-orbit orbit-two"></div>
+
+    <div class="hero-stamp">
+      FRESH<br>
+      <b>& TASTY</b>
+      <small>ASR KAFE</small>
+    </div>
+
+    <div class="hero-note">
+      Mazali taomlar<br>
+      <b>sizni kutmoqda</b>
+    </div>
+  </div>
+
+  <div class="hero-bottom">
+    <span>01 — 03</span>
+    <span>TA'MDAN BAHRA OLING</span>
+    <span>↓</span>
+  </div>
+</section>
+
+<section class="menu-section" id="menyu">
+
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow dark">
+        <i></i> BIZNING MENYU
+      </span>
+      <h2>Sevimli taomingizni<br><em>tanlang</em></h2>
+    </div>
+
+    <p>
+      Har bir taom o'ziga xos masalliqlar
+      va e'tibor bilan tayyorlanadi.
+    </p>
+  </div>
+
+  <div class="menu-tools">
+    <div class="category-pills">
+      <a class="pill active" href="#salatlar">Salatlar</a>
+      <a class="pill" href="#shashliklar">Shashliklar</a>
+      <a class="pill" href="#taomlar">Taomlar</a>
+    </div>
+
+    <label class="search-box">
+      <span>⌕</span>
+      <input id="searchInput" type="search"
+        placeholder="Taom qidirish...">
+    </label>
+  </div>
+
+  <!-- SALATLAR -->
+  <section class="food-group" id="salatlar">
+    <div class="group-title">
+      <div>
+        <span>01 / YANGI VA MAZALI</span>
+        <h3>Salatlar</h3>
+      </div>
+      <p>Yengil va yoqimli tanlovlar</p>
+    </div>
+
+    <div class="food-grid">
+
+      <article class="food-card" data-name="Мужской каприз salat">
+        <div class="food-image">
+          <img src="./mujskoy kapriz.jpg" alt="Мужской каприз">
+          <span class="food-number">01</span>
+        </div>
+        <div class="food-info">
+          <h4>Мужской каприз</h4>
+          <div class="food-bottom">
+            <span class="price">30 000 <small>so'm</small></span>
+            <span class="food-tag">Salat</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="food-card" data-name="Шалун salat">
+        <div class="food-image">
+          <img src="./shalun.jpg" alt="Шалун">
+          <span class="food-number">02</span>
+        </div>
+        <div class="food-info">
+          <h4>Шалун салат</h4>
+          <div class="food-bottom">
+            <span class="price">35 000 <small>so'm</small></span>
+            <span class="food-tag">Salat</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="food-card" data-name="Цезарь sezar salat">
+        <div class="food-image">
+          <img src="./sezar.jpg" alt="Цезарь">
+          <span class="food-number">03</span>
+        </div>
+        <div class="food-info">
+          <h4>Цезарь салат</h4>
+          <div class="food-bottom">
+            <span class="price">35 000 <small>so'm</small></span>
+            <span class="food-tag">Salat</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="food-card" data-name="Греческий grek salat">
+        <div class="food-image">
+          <img src="./grecheskiy.jpg" alt="Греческий">
+          <span class="food-number">04</span>
+        </div>
+        <div class="food-info">
+          <h4>Греческий салат</h4>
+          <div class="food-bottom">
+            <span class="price">26 000 <small>so'm</small></span>
+            <span class="food-tag">Salat</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SHASHLIKLAR -->
+  <section class="food-group" id="shashliklar">
+    <div class="group-title">
+      <div>
+        <span>02 / KO'MIRDA PISHGAN</span>
+        <h3>Shashliklar</h3>
+      </div>
+      <p>Olovda pishgan lazzat</p>
+    </div>
+
+    <div class="food-grid">
+
+      <article class="food-card" data-name="Lola shashlik">
+        <div class="food-image">
+          <img src="./lola.jpg" alt="Lola shashlik">
+          <span class="food-number">01</span>
+        </div>
+        <div class="food-info">
+          <h4>Lola shashlik</h4>
+          <div class="food-bottom">
+            <span class="price">20 000 <small>so'm</small></span>
+            <span class="food-tag">Shashlik</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="food-card" data-name="Qirqma shashlik">
+        <div class="food-image">
+          <img src="./qirqma shashlik.jpg" alt="Qirqma shashlik">
+          <span class="food-number">02</span>
+        </div>
+        <div class="food-info">
+          <h4>Qirqma shashlik</h4>
+          <div class="food-bottom">
+            <span class="price">30 000 <small>so'm</small></span>
+            <span class="food-tag">Shashlik</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="food-card" data-name="BBQ assorti">
+        <div class="food-image">
+          <img src="./BBQ assorti.jpg" alt="BBQ assorti">
+          <span class="food-number">03</span>
+        </div>
+        <div class="food-info">
+          <h4>BBQ ассорти</h4>
+          <div class="food-bottom">
+            <span class="price">900 000 <small>so'm</small></span>
+            <span class="food-tag">Assorti</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- TAOMLAR -->
+  <section class="food-group" id="taomlar">
+    <div class="group-title">
+      <div>
+        <span>03 / SHEF TAVSIYASI</span>
+        <h3>Taomlar</h3>
+      </div>
+      <p>To'yimli va mazali taomlar</p>
+    </div>
+
+    <div class="food-grid">
+
+      <article class="food-card" data-name="Steyk steak">
+        <div class="food-image">
+          <img src="./steyk.jpg" alt="Steyk">
+          <span class="food-number">01</span>
+        </div>
+        <div class="food-info">
+          <h4>Стейк</h4>
+          <div class="food-bottom">
+            <span class="price">150 000 <small>so'm</small></span>
+            <span class="food-tag">Taom</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="food-card" data-name="Tabaka tovuq">
+        <div class="food-image">
+          <img src="./tabaka.webp" alt="Tabaka">
+          <span class="food-number">02</span>
+        </div>
+        <div class="food-info">
+          <h4>Табака <small class="weight">300 gramm</small></h4>
+          <div class="food-bottom">
+            <span class="price">25 000 <small>so'm</small></span>
+            <span class="food-tag">Taom</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="food-card" data-name="Мясо по домашнему">
+        <div class="food-image">
+          <img src="./myaso po domashnemu.jpg" alt="Мясо по домашнему">
+          <span class="food-number">03</span>
+        </div>
+        <div class="food-info">
+          <h4>Мясо по домашнему</h4>
+          <div class="food-bottom">
+            <span class="price">50 000 <small>so'm</small></span>
+            <span class="food-tag">Taom</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="food-card" data-name="Котлет по домашнему kotlet">
+        <div class="food-image">
+          <img src="./kotlet po domashnemu.jpg" alt="Котлет по домашнему">
+          <span class="food-number">04</span>
+        </div>
+        <div class="food-info">
+          <h4>Котлет по домашнему</h4>
+          <div class="food-bottom">
+            <span class="price">50 000 <small>so'm</small></span>
+            <span class="food-tag">Taom</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <p class="no-results" id="noResults" hidden>
+    Bu nomdagi taom topilmadi.
+  </p>
+
+</section>
+</main>
+
+<footer class="footer">
+  <a class="brand footer-brand" href="#bosh-sahifa">
+    <span class="brand-mark">A</span>
+    <span>ASR <b>KAFE</b>
+      <small>MAZALI TA'MLAR MASKANI</small>
+    </span>
+  </a>
+
+  <p>Yaxshi ta'm — yaxshi kayfiyat.</p>
+  <span>© 2026 ASR KAFE</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
